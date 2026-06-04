@@ -1,0 +1,10 @@
+def menu():
+    print("~" * 50)
+    print("\t\t Tasks Management System")
+    print("~"*50)
+    print("\t1.Add Task")
+    print("\t2.Update Task")
+    print("\t3.Delete Task")
+    print("\t4.View Task")
+    print("\t5.Exit()")
+    print("~"*50)
